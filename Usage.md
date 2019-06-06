@@ -10,7 +10,7 @@ A script for extracting time series data from an OSI PI database
 
 ## Preparation before running
 
-Create a list of tags you want to extract in a file. The name of the file can be specified as a command line argument but the default name is "tag.list". One tag per line. Use say PI-Explorer to see a list of available tags.
+Create a list of tags you want to extract in a file. The name of the file can be specified as a command line argument but the default name is "tag.list". One tag per line. Lines starting with # will be ignored. Use say PI-Explorer to see a list of available tags.
 
 ## Examples of usage:
 
