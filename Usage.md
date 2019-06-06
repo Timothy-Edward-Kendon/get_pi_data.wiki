@@ -59,5 +59,5 @@ A time series is fetched in packets. The values for the packets can be averaged 
 
 ```python get_pi_data.py --pave --psize "1d" ew -w "3650d"```   
 
-where --psize specifies the packet size with format as per time window, and --pave specifies that we want to average the values in the packet. The default packet size is one day, so in the above (verbose) example the ```--psize "1d"``` does not need to be given.
+where --psize specifies the packet size with format as per time window, and --pave specifies that we want to average the values in the packet. The packet size is an optional parameter which defaults to one day. So in the above (verbose) example, the ```--psize "1d"``` does not need to be given.
 
