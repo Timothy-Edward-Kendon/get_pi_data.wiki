@@ -57,7 +57,7 @@ Similar to sw, except that you specify the end time and the time window. In this
 
 A time series is fetched in packets. The values for the packets can be averaged so that only one value is written to file. So if the user is fetching a time series over the past 10 years and wants just daily averages, the following can be used:
 
-```python get_pi_data.py --pave -psize "1d" ew -w "3650d"```   
+```python get_pi_data.py --pave --psize "1d" ew -w "3650d"```   
 
-where --psize specifies the packet size with format as per time window, and --pave specifies that we want to average the values in the packet. 
+where --psize specifies the packet size with format as per time window, and --pave specifies that we want to average the values in the packet. The default packet size is one day, so in the above (verbose) example the ```--psize "1d"``` does not need to be given.
 
